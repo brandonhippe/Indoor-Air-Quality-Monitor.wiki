@@ -103,7 +103,6 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, began PM 
 <H1>Week 4: January 23rd 2022 - January 30th 2022</H1>
 
 <h3>Team Review:</h3>
-This week, we met with Dr. Burnett for the first time
 <ul>
 <li>Team submitted project proposal draft to Dr. Acken.</li>
 <li>Team reviewed rough draft of the project proposal and made adjustments according to the feedback from Dr. Acken.</li>
