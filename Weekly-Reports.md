@@ -100,3 +100,26 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, began PM 
 
 ***
 ***
+<H1>Week 4: January 23rd 2022 - January 30th 2022</H1>
+
+<h3>Team Review:</h3>
+This week, we met with Dr. Burnett for the first time
+<ul>
+<li>Team submitted project proposal draft to Dr. Acken.</li>
+<li>Team reviewed rough draft of the project proposal and made adjustments according to the feedback from Dr. Acken.</li>
+<li>Team submitted rough draft of project proposal to Andrew Greenberg before our final review.</li>
+<li>Team received feedback from Dr. Elliott Gall in regards to HVAC systems in PSU.</li>
+<li>Team delegated tasks for the current week with emphasis on the research.</li>
+<li>Continued HVAC research and discussed the possibility of scheduling a tour with engineering building facilities, this will be a topic during our 4:30 meeting with Dr. Acken.</li>
+<li>Checked with EPL for parts availability, found sensors not available. How should we go about purchasing sensors? We’re currently building spreadsheet(s) with our necessary components, would we be able to send that information to Dr. Burnett for him to order?</li>
+</ul>
+<br><br>
+<h3>Individual Review</h3>
+Adam Dezay: Continued CO2 sensor research. <br>
+Manuel Garcia: Continued Smart mesh and kicad research. <br>
+Brandon Hippe: Started basic tests on viability of custom ultrasonic anemometer. Continues to develop final anemometer pending results.<br>
+Mercedes Newton: Reached out to faculty about HVAC system used at PSU, continued PM sensor research. Organized team trello/documentation. <br>
+
+
+***
+***
