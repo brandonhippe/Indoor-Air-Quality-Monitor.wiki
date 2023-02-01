@@ -145,9 +145,15 @@ The hardware components will include:
 <p>Code for the nodes will be developed using Energia IDE. For the host system, we plan to base our code on the work of the 2022 Capstone team, who developed their host software in Python.</p>
 
 The L1 Block Diagram for the nodes and for the sensor network are as follows:
-
-
-[Diagram: L1 Block Diagram]
+<p align="center">
+<img src="https://github.com/brandonhippe/412AirQualityCapstone/blob/main/Images/L1diagram.jpg" alt="L1"  width="500" height="500"> 
+</p>
+<br>
+<p align="center">
+<img align="center" src="https://github.com/brandonhippe/412AirQualityCapstone/blob/main/Images/L1diagramP2.jpg" alt="L1P2"  width="500" height="500"> 
+<br>
+</p>
+<p align="center">[Diagram: L1 Block Diagram]</p>
 
 <p>We have done some initial research and estimations into power consumption versus sampling rate for each of the components we have completed research on. Below are three graphs showing this data, one for each type of sensor. The dotted red line on each graph represents the average power consumption of each sensor to obtain 1 year battery life on a single 18650 Lithium Ion battery cell.</p>
 
@@ -155,6 +161,13 @@ The L1 Block Diagram for the nodes and for the sensor network are as follows:
 <p>We have also completed some estimates about whole system battery life for potentially viable sensor configurations. Information on these configurations is available in section 6.1. The only sensors included in this summary are the ones that reach low enough power consumption at any point in the above graphs. Each sensor also has a different sampling rate, which is noted in the information. The configurations are sorted by lowest average power consumption per sampling rate (E.g lower power consumption is better and sampling more frequently is better)</p>
 
 <p>From these calculations, it should be feasible to reach 1 year battery life, given enough batteries and/or low enough sampling rates.</p>
+
+<p align="center">
+<img align="center" src="https://github.com/brandonhippe/412AirQualityCapstone/blob/main/Images/Power_Consumption_vs_Sampling_Rate.png" alt="L1P2"  width="500" height="500"> 
+<br>
+</p>
+<p align="center">[Diagram: Power Consumption Vs. sampling rate ]</p>
+
 
 <h3>Verification plans</h3>
 
@@ -164,9 +177,20 @@ The L1 Block Diagram for the nodes and for the sensor network are as follows:
 <h2>Project Management Plan</h2>
 <h3>Timeline, with milestones</h3>
 
-[Timelines of project - Winter]
+<p align="center">
+<img align="center" src="https://github.com/brandonhippe/412AirQualityCapstone/blob/main/Images/wintertimeline.jpg" alt="L1P2"  width="500" height="500"> 
+<br>
+</p>
+<p align="center">[Timelines of project - Winter]</p>
 
-[Timeline of Project - Spring]
+
+<p align="center">
+<img align="center" src="https://github.com/brandonhippe/412AirQualityCapstone/blob/main/Images/springtimeline.jpg" alt="L1P2"  width="500" height="500"> 
+<br>
+</p>
+<p align="center">[Timeline of Project - Spring]</p>
+
+
 [Full Excel of Gantt Chart](https://github.com/brhttps://github.com/brandonhippe/412AirQualityCapstone/blob/main/Documentation/412_GanttChart.xlsxandonhippe/412AirQualityCapstone/blob/main/Documentation/412_GanttChart.xlsx)
 
 <h3>Budget and Resources</h3>
