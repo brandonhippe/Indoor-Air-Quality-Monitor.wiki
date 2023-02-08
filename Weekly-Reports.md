@@ -122,3 +122,22 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, continued
 
 ***
 ***
+<H1>Week 5:  January 31st 2022 - February 6th 2022</H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Team submitted project proposal to Dr. Burnett.</li>
+<li>Team prepared project proposal presentation for Dr. Acken.</li>
+<li>Team continued prototype sensor/smartmesh development.</li>
+<li>Checked part availability in the EPL.</li>
+</ul>
+<br><br>
+<h3>Individual Review</h3>
+Adam Dezay: Continued CO2 sensor research. Worked on presentation. <br>
+Manuel Garcia: Continued Smart mesh and kicad research. Worked on presentation. <br>
+Brandon Hippe: Continued ultrasonic anemometer research and design. Worked on presentation.<br>
+Mercedes Newton: Continued PM sensor research. Organized team trello/documentation. Worked on presentation.<br>
+
+
+***
+***
