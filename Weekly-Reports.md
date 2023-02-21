@@ -141,3 +141,51 @@ Mercedes Newton: Continued PM sensor research. Organized team trello/documentati
 
 ***
 ***
+<H1>Week 6:  February 6th 2022 - February 13th 2022</H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Conducted first team check in with professor Greenberg.</li>
+<li>Further solidified sensor choices, aim to order sensors during Monday meeting.</li>
+<li>Looked into alternate microcontrollers that would fit our application better.</li>
+<li>Worked on getting example code working on our MSP 430s</li>
+<li>Working towards getting list of components ready to purchase</li>
+<li>Making final tweaks to project proposal before submission by Friday noon</li>
+</ul>
+<h3>Questions for moving forward:</h3>
+<ul>
+<li>Can we get the template for submitting order requests so we can order components soon?</li>
+<li>Is there any chance of using the STM32 L series chip?</li>
+<li>When is our next meeting with Dr. Burnett?</li>
+</ul>
+<br><br>
+<h3>Individual Review</h3>
+Adam Dezay:Continued CO2 sensor research. updated wiki <br>
+Manuel Garcia: Continued Smart mesh and kicad research, worked on initial MSP430/ Energia / Code Composer Studio setup, Researched other microcontrollers that may fit our application better<br>
+Brandon Hippe: Continued to develop final anemometer pending results.<br>
+Mercedes Newton: Continued PM sensor research. Organized team trello/documentation. <br>
+
+
+***
+***
+<H1>Week 7:  February 13th 2022 - February 20th 2022 </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Conducted first in person team check in with Dr. Burnett.</li>
+<li>Solidified sensor choices.</li>
+<li>Worked on getting example code working on our MSP 430.</li>
+<li>Achieved working MSP 430/energia on ¾ team member computers.</li>
+<li>Created a list of components ready to purchase.</li>
+<li>Making final tweaks to the project proposal before submission by Monday the 20th.</li>
+</ul>
+<br><br>
+<h3>Individual Review</h3>
+Adam Dezay:Continued CO2 sensor research, decided on SGP30, worked on final project proposal, updated Wiki, Started on CO2 code, Updated final proposal.  <br>
+Manuel Garcia: Continued Smart mesh and kicad research, worked on initial MSP430/ Energia / Code Composer Studio setup, assisted teammates with MSP 430.<br>
+Brandon Hippe: Continued to develop final anemometer pending results, organized ordering spreadsheet, updated proposal, assisted teammates with MSP 430.<br>
+Mercedes Newton: Continued PM sensor research, decided on SPS30. Organized team trello/documentation.<br>
+
+
+***
+***
