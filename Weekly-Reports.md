@@ -17,7 +17,7 @@
 </ul
 <li>Team conducted initial research and began brainstorming potential solutions.</li>
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay: Agreed to create wiki for team Github.<br>
 Brandon Hippe: Began python script for component power consumption estimations.<br>
@@ -61,7 +61,7 @@ Mercedes Newton: Curated team Report.<br>
 <li>Team delegated tasks for the current week with emphasis on the project proposal and research, specific tasks are listed below.</li>
 
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay: Developing project Gantt chart, documented project in the project proposal<br>
 Manuel Garcia: Conducted initial research and began weighting benefits of specific components,  assisted in documenting projects in the project proposal.<br>
@@ -91,7 +91,7 @@ This week, we met with Dr. Burnett for the first time
 <li>Team finished rough draft of project proposal</li>
 <li>Team delegated tasks for the current week with emphasis on the research and planning.</li>
 </ul
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay: Created and revised gantt chart during team meeting, began CO2 sensor research <br>
 Manuel Garcia: Continued Smart mesh and kicad research <br>
@@ -112,7 +112,7 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, began PM 
 <li>Continued HVAC research and discussed the possibility of scheduling a tour with engineering building facilities, this will be a topic during our 4:30 meeting with Dr. Acken.</li>
 <li>Checked with EPL for parts availability, found sensors not available. How should we go about purchasing sensors? We’re currently building spreadsheet(s) with our necessary components, would we be able to send that information to Dr. Burnett for him to order?</li>
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay: Continued CO2 sensor research. <br>
 Manuel Garcia: Continued Smart mesh and kicad research. <br>
@@ -131,7 +131,7 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, continued
 <li>Team continued prototype sensor/smartmesh development.</li>
 <li>Checked part availability in the EPL.</li>
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay: Continued CO2 sensor research. Worked on presentation. <br>
 Manuel Garcia: Continued Smart mesh and kicad research. Worked on presentation. <br>
@@ -158,7 +158,7 @@ Mercedes Newton: Continued PM sensor research. Organized team trello/documentati
 <li>Is there any chance of using the STM32 L series chip?</li>
 <li>When is our next meeting with Dr. Burnett?</li>
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay:Continued CO2 sensor research. updated wiki <br>
 Manuel Garcia: Continued Smart mesh and kicad research, worked on initial MSP430/ Energia / Code Composer Studio setup, Researched other microcontrollers that may fit our application better<br>
@@ -179,7 +179,7 @@ Mercedes Newton: Continued PM sensor research. Organized team trello/documentati
 <li>Created a list of components ready to purchase.</li>
 <li>Making final tweaks to the project proposal before submission by Monday the 20th.</li>
 </ul>
-<br><br>
+<br>
 <h3>Individual Review</h3>
 Adam Dezay:Continued CO2 sensor research, decided on SGP30, worked on final project proposal, updated Wiki, Started on CO2 code, Updated final proposal.  <br>
 Manuel Garcia: Continued Smart mesh and kicad research, worked on initial MSP430/ Energia / Code Composer Studio setup, assisted teammates with MSP 430.<br>
