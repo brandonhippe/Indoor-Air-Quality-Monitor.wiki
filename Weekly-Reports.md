@@ -416,3 +416,134 @@ Coordinated team planning for upcoming term and updated gantt charts.
 
 ***
 ***
+<H1>Week 15: April 17th 2022 - April 24th 2022   </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Team members are each working on specified sensor/component tasks.</li>
+<li>Team submitted new equipment request for New MSP430 boards</li>
+<li>Team received new equipment: PM sensor cables</li>
+<li>Still waiting on anemometer</li>
+<li>Established communication with PM and eCO2 sensors! Data is coming in!</li>
+<li>PM and eCO2 sensor code is complete and (hopefully entirely) debugged</li>
+<li>Breadboard prototype (minus anemometer and SmartMesh) is ready </li>
+<li>Team decided to meet in person each week on campus at 2pm on Thursdays before advisor meetings</li>
+<li>Team will meet with Dr. Burnett for this week while Dr. Acken is at conferences.</li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+I finally got a signal to the sensors thanks to help from Brandon and Mercedes. We are getting CRC code error but were unable to quickly debug it. Needs more work.
+Wiki caught up to week 14 of work. Gave my MSP430 to Brandon since his got fried
+
+Manuel Garcia: 
+Got UART working on the MSP430. Successfully pulling outside data on the msp430, transmitting that data over UART to an esp32, hosting that data on a local server via the esp32 that is accessible via the web browser. Have not had successful transmissions with the smartmesh yet, but now that we can tell that we are successfully transmitting data we just need to figure out proper smartmesh pin settings and baud rate.
+
+Brandon Hippe: 
+Fried an MSP430 (lesson learned: don’t short 5V and ground together if you don’t want a glowing inductor/resistor and magic smoke). Wired up breadboard prototype (shown in figure two) and worked on debugging PM and eCO2 sensor code. Both are working fully as intended. Wrote a library for anemometer so debugging can begin as soon as it arrives.
+
+Mercedes Newton: 
+PM2.5 sensor updates - Continued debugging efforts for PM sensor and worked to connect to UART with brandon.
+
+
+
+
+
+***
+***
+<H1>Week 16: April 25th 2022 - May 1st 2022    </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Met with Dr. Burnett to discuss progress as well as giving a demo of the first working prototype of PM and CO2 sensor. </li>
+<li>Discussed switching gears on the Anemometer</li>
+<li>Splitting teams into 2 when we meet for our weekly workshop time</li>
+<ul>
+<li>Manuel and Brandon will work on code optimization and getting Smartmesh to work</li>
+<li>Adam and Mercedes will work on PCB design and enclosure</li>
+</ul>
+<li>Moving away from EnergyTrace due to the voltage/current requirements.</li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+Learning how to design PCB and how to use KiCAD. Updated Wiki. Teaming up with Mercedes to make the enclosure. Writing meeting notes for the week as we make decisions on how we are going into the last stretch of the project. 
+
+Manuel Garcia: 
+Troubleshot briefly Smartmesh with Professor Burnett. Attempted to connect last years capstone project with the host node, however still unable to connect smartmesh node. We are digging into the code for the smartmesh to see what we are missing. Worked on the battery regulating circuit, almost fully complete, however need to find 3.7 to 5v power conversion.
+
+Brandon Hippe: 
+Started work on power measurements, using Joulescope instead of EnergyTrace due to 5V requirement and current specs. Wrote a python program to calculate measurement periods based on power consumption. Fixed CO2 sensor not sleeping
+
+Mercedes Newton: 
+PM2.5 sensor updates - Worked on debugging some of the pm2.5 sensor code. Started the process of designing our PCB and physical CAD model. Making key decisions that will affect where things go and mount and should start serious drafting in the coming weeks.
+
+
+
+
+***
+***
+<H1>Week 17: May 1st 2022 - May 8th    </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Met with Dr. Acken in person to update team progress and outline a plan for the upcoming month. </li>
+<li>Finished PCB schematic, now focusing on PCB routing </li>
+<li>Pushed enclosure build date forward to give time for anemometer calibration </li>
+<li>Began enclosure design to be completed this week </li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+Updated wiki and began on making the manual for the machine including instructions for build. Focusing on learning how to design and build PCBs and learning how to use 3D printers in the EPL so I can be better help for Manuel and Mercedes 
+
+Manuel Garcia: 
+Turned over smartmesh progress to Brandon, and switched focus to PCB design and layout. After troubleshooting for a few months we are almost certain that we have the correct hardware configuration for the smartmesh, but still do not have code functioning for communicating the smartmesh with the host node. Going to continue making smartmesh progress while our PCB is printing. 
+
+Designed the first round PCB schematic, as a team we decided to make a hat for the msp430. Made key decisions on some components to use such as the battery management circuits, as well as what mosfets to use in order for proper voltage level shifting and putting sensors to sleep. Working on making the correct layout for the msp430 hat, so that it will fit right on top of the pins of our microcontroller. Should be able to send a board out for production within the next couple of days. Planning on using OSH park for the first round prints.
+
+Brandon Hippe: 
+Switched to working on smartmesh integration with breadboard prototype. Running into a problem where smartmesh boards indicator LEDs don’t light up when power is supplied, except when physically pressing on the header pins with my fingers. Manny hasn’t had this issue, so I'm waiting to get my hands on one of the boards he’s been working with. Indicator LEDs not lighting up likely isn’t an issue for the project as long as the smartmesh boards are actually working, but troubleshooting the connection with the host node isn’t easy without them.
+
+Mercedes Newton: 
+Focused on designing physical CAD models in FreeCAD. Began a 3d printing draft to be completed and put in the printing queue for the EPL by May 6th (designing to be printed by “Hyde” machine in EPL).
+
+
+
+
+***
+***
+<H1>Week 18: May 8th 2022 - May 15th </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Met with Dr. Acken and Dr Burnett in person to update team progress and outline PCB, enclosure, and mounting plans</li>
+Finished PCB version 1, waiting on arrival</li>
+Enclosure 3D Models being finalized, getting ready to print in EPL</li>
+Figured out SmartMesh IP functionality, ran 3hr test during WEST Lab Group Meeting obtaining CO2 and PM data</li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+Updated wiki to include last week’s report as well as the home page for the Wiki. Received the enclosure files from mercedes and am looking to get started on printing it and making adjustments as we see fit to match any of our components using FreeCAD. Also got more of the manual/instructions complete to include any trouble we encountered. 
+
+Manuel Garcia: 
+Made several small changes to the original PCB schematic. Sourced and ordered components for PCB. Found footprints and designed KiCad model. Ordered PCB with express shipping. PCB should be in within the next week (Hopefully before friday). Finalized battery/ power management design and ordered those parts as well.
+
+
+Brandon Hippe: 
+Figured out SmartMesh issues, fixed up main code and ran first tests. Starting to work on modifying last year’s python scripts to fit our use case.
+
+Mercedes Newton: 
+Drafted several concept designs for final project enclosure. Got the go ahead on one model with several different configurations depending on included sensors. Designed in FreeCAD the first edition of our enclosure to be made on the “HYDE” 3d printer in the EPL. Turned over to Manuel & Adam to get 3D printed this week. Adjusting and editing 3d models as changes are suggested and discrepancies found.
+
+
+
+
+
+***
+***
