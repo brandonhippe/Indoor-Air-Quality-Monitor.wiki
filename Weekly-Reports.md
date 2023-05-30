@@ -1,4 +1,4 @@
-<H1>Week 1: January 2nd 2022 - January 9th 2022 </H1>
+<H1>Week 1: January 2nd 2023 - January 9th 2023 </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -26,7 +26,7 @@ Mercedes Newton: Curated team Report.<br>
 
 ***
 ***
-<H1>Week 2: January 10th 2022 - January 17th 2022 </H1>
+<H1>Week 2: January 10th 2023 - January 17th 2023 </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -71,7 +71,7 @@ Mercedes Newton: Curated team Report, further documented project in the project 
 
 ***
 ***
-<H1>Week 3: January 16th 2022 - January 23th 2022</H1>
+<H1>Week 3: January 16th 2023 - January 23th 2023</H1>
 
 <h3>Team Review:</h3>
 This week, we met with Dr. Burnett for the first time
@@ -100,7 +100,7 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, began PM 
 
 ***
 ***
-<H1>Week 4: January 23rd 2022 - January 30th 2022</H1>
+<H1>Week 4: January 23rd 2023 - January 30th 2023</H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -122,7 +122,7 @@ Mercedes Newton: Reached out to faculty about HVAC system used at PSU, continued
 
 ***
 ***
-<H1>Week 5:  January 31st 2022 - February 6th 2022</H1>
+<H1>Week 5:  January 31st 2023 - February 6th 2023</H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -141,7 +141,7 @@ Mercedes Newton: Continued PM sensor research. Organized team trello/documentati
 
 ***
 ***
-<H1>Week 6:  February 6th 2022 - February 13th 2022</H1>
+<H1>Week 6:  February 6th 2023 - February 13th 2023</H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -168,7 +168,7 @@ Mercedes Newton: Continued PM sensor research. Organized team trello/documentati
 
 ***
 ***
-<H1>Week 7:  February 13th 2022 - February 20th 2022 </H1>
+<H1>Week 7:  February 13th 2023 - February 20th 2023 </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -189,7 +189,7 @@ Mercedes Newton: Continued PM sensor research, decided on SPS30. Organized team 
 
 ***
 ***
-<H1>Week 8:  February 20th 2022 - February 27th 2022 </H1>
+<H1>Week 8:  February 20th 2023 - February 27th 2023 </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -242,7 +242,7 @@ Mercedes Newton: Continued PM sensor code & circuit. Organized team trello/docum
 
 ***
 ***
-<H1>Week 10:  March 6th 2022 - March 12th 2022 </H1>
+<H1>Week 10:  March 6th 2023 - March 12th 2023 </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -282,7 +282,7 @@ PM2.5 sensor updates - Working on connecting PM2.5 sensor to Energia and produci
 
 ***
 ***
-<H1>Week 11:  March 13th 2022 - March 19th 2022  </H1>
+<H1>Week 11:  March 13th 2023 - March 19th 2023  </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -313,7 +313,7 @@ PM2.5 sensor updates - Working on connecting PM2.5 sensor to Energia and produci
 
 ***
 ***
-<H1>Week 12: March 20th 2022 - March 27th 2022  </H1>
+<H1>Week 12: March 20th 2023 - March 27th 2023  </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -346,7 +346,7 @@ PM2.5 sensor updates - No updates, planning on finishing up sensor code and conn
 
 ***
 ***
-<H1>Week 13: April 3rd 2022 - April 10th 2022  </H1>
+<H1>Week 13: April 3rd 2023 - April 10th 2023  </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -381,7 +381,7 @@ PM2.5 sensor updates - Working on connecting PM2.5 sensor to Energia and produci
 
 ***
 ***
-<H1>Week 14:  April 10th 2022 - April 17th 2022  </H1>
+<H1>Week 14:  April 10th 2023 - April 17th 2023  </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -416,7 +416,7 @@ Coordinated team planning for upcoming term and updated gantt charts.
 
 ***
 ***
-<H1>Week 15: April 17th 2022 - April 24th 2022   </H1>
+<H1>Week 15: April 17th 2023 - April 24th 2023   </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -452,7 +452,7 @@ PM2.5 sensor updates - Continued debugging efforts for PM sensor and worked to c
 
 ***
 ***
-<H1>Week 16: April 25th 2022 - May 1st 2022    </H1>
+<H1>Week 16: April 25th 2023 - May 1st 2022    </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -485,7 +485,7 @@ PM2.5 sensor updates - Worked on debugging some of the pm2.5 sensor code. Starte
 
 ***
 ***
-<H1>Week 17: May 1st 2022 - May 8th    </H1>
+<H1>Week 17: May 1st 2023 - May 8th    </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -516,7 +516,7 @@ Focused on designing physical CAD models in FreeCAD. Began a 3d printing draft t
 
 ***
 ***
-<H1>Week 18: May 8th 2022 - May 15th </H1>
+<H1>Week 18: May 8th 2023 - May 15th </H1>
 
 <h3>Team Review:</h3>
 <ul>
@@ -541,6 +541,68 @@ Figured out SmartMesh issues, fixed up main code and ran first tests. Starting t
 Mercedes Newton: 
 Drafted several concept designs for final project enclosure. Got the go ahead on one model with several different configurations depending on included sensors. Designed in FreeCAD the first edition of our enclosure to be made on the “HYDE” 3d printer in the EPL. Turned over to Manuel & Adam to get 3D printed this week. Adjusting and editing 3d models as changes are suggested and discrepancies found.
 
+
+
+
+
+***
+***
+<H1>Week 19: May 15th 2023 - May 22nd </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Team 3d printed the enclosure in the epl and decided to utilize laser cutting as opposed to 3d printing in interest of selecting a more price efficient option </li>
+<li>Discussed starting on documentation soon as opposed to waiting until June 1st</li>
+<li>Discussed increasing number of batteries, based on initial power consumption testing, 1 will not be enough for 1 year battery life. Enclosure will have space for 4 18650 cells, so ultimately it's a matter of cost vs measurement rate. Measurement periods calculated using current power measurements are shown in table two.</li>
+<li>Discussed PCB revisions. New PCB order will be sent out this week, if necessary.</li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+Started on the final report rough draft as well as finishing up the BOM and manual. Updated Wiki 
+
+Manuel Garcia: 
+Built 2 different PCB configuration, one with high side mosfet and the other with low side mosfets. Having issues with power draw still in both configs, attempting to troubleshoot solution.
+
+Brandon Hippe: 
+Started on power consumption testing. Figured out high idle current issue, for some reason setting one of the GPIOs to high on the MSP430 consumes ~10mA of current, even though the pin isn’t connected to anything. Tried connecting a load (used 1.8 kΩ resistor) to see if that would bring the current back to expected levels, but that just added to the current used for setting the pin high. Upon further testing, it turns out setting pin 8 high draws ~10.2 mA of current and setting pin 32 high draws ~29.7 mA of current, but all other pins do not have any noticeable current draw, so those will be used instead. Also worked on laser cutting model, and did first test cuts.
+
+Mercedes Newton: 
+Reviewed the first 3d printed model and discussed steps moving forward. Switching focus from enclosure to assembly and documentation.  
+
+
+
+
+
+***
+***
+<H1>Week 20: May 22nd 2023 - May 29th </H1>
+
+<h3>Team Review:</h3>
+<ul>
+<li>Team began working on a rough draft of the final report as well as an academic report per Dr. Burnett’s suggestion </li>
+<li>Team is writing a website to show our work then adding a QR code to our final poster that links to that. We hope to get it hosted by the university. </li>
+<li>Building the last 2 enclosures and soldering the last nodes</li>
+<li>Working on having 2 working final nodes to present on Thursday to Dr. Burnett
+</li>
+</ul>
+<br>
+
+<h3>Individual Review</h3>
+Adam Dezay:  
+Almost finished with the first draft of a website. Still need to figure out how to get it hosted on the university’s website. Finishing up the draft of the final report. Updating Github. 
+
+Manuel Garcia: 
+Built 2 more PCBs, finished modifications of PCBs and made changes to existing ones. Order and built batter supply modules, and tested them with our ful built circuit. Prepared test setup for week 20 demo
+
+
+Brandon Hippe: 
+Continued to work on ironing out hardware issues, graphing script, and power testing. Planning to work on demo builds this week and cleaning up GitHub. 
+
+
+Mercedes Newton: 
+Began documentation process and transferred team documentation to final report in LaTex. Soldered and modified PCB boards. 
 
 
 
